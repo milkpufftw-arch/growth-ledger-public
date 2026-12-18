@@ -1,0 +1,17 @@
+{
+  "name": "growth-ledger",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Growth Ledger 試算表模板與 Apps Script 本機驗證",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "clasp": "npx --yes @google/clasp@3",
+    "clasp:login": "npx --yes @google/clasp@3 login",
+    "clasp:status": "npx --yes @google/clasp@3 show-file-status",
+    "clasp:push": "npx --yes @google/clasp@3 push",
+    "clasp:open": "npx --yes @google/clasp@3 open-script"
+  }
+}

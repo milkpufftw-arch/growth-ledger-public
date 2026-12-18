@@ -1,0 +1,30 @@
+# 開發環境與敏感檔案（絕不提交）
+node_modules/
+coverage/
+dist/
+build/
+
+# 環境變數與憑證（本專案不使用 .env；設定改用 Apps Script 指令碼屬性）
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+*service-account*.json
+*service_account*.json
+secrets/
+*.token
+
+# clasp（授權 token 與專案對應只留在開發者本機）
+.clasp.json
+.clasprc.json
+
+# 日誌與暫存
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
